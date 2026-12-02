@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+google-genai>=1.0.0
+pydantic>=2
+python-dotenv
+
+edge-tts>=7.0
+
+httpx>=0.27
