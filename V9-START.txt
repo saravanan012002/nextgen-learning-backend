@@ -1,0 +1,8 @@
+NextGen Learning V9
+Copy .env.example to .env and enter your existing Gemini text API key.
+ENABLE_IMAGES=1, ENABLE_WIKIMEDIA=1, ENABLE_OPENVERSE=1.
+Leave PEXELS_API_KEY and PIXABAY_API_KEY blank; ENABLE_GEMINI_IMAGES=0.
+Install: npm install; python -m pip install -r server/requirements.txt
+Run npm run api and npm run dev in separate terminals.
+Check /api/health and POST /api/image with prompt and keywords.
+Public images are retrieved, not generated. Check source/license and suitability before distributing lessons. Public APIs may throttle or return no matches; diagrams remain the fallback.

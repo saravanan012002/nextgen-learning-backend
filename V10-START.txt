@@ -1,0 +1,10 @@
+NextGen Learning V10 — updated from your V9 source
+1. Extract ZIP to a new folder. Copy your own local .env into it; do not share keys.
+2. npm ci
+3. python -m pip install -r server/requirements.txt
+4. npm run api
+5. In another terminal: npm run dev
+6. Upload tests/toc.pdf, tests/plain.pdf or tests/single.pdf to manually verify.
+7. For actual generated illustrations set ENABLE_IMAGES=1 and ENABLE_GEMINI_IMAGES=1 in .env. Gemini image quota/billing is required; licensed image search is a fallback.
+8. node tests/structure.test.mjs runs offline fixture and timeline checks.
+Read TEST-REPORT.md before client delivery.
