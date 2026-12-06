@@ -1,0 +1,7 @@
+NextGen Learning V6 — Clear English teacher
+Copy .env.example to .env and add your Gemini key.
+npm install
+python -m pip install -r server/requirements.txt
+npm run api
+In another terminal: npm run dev
+Open http://localhost:5173. English lessons, Tamil or English microphone questions, female Indian English neural voice, 0.9x speed, +30% synthesis volume and playback volume control. No raw PDF narration fallback. Live services and playback need local testing.

@@ -1,0 +1,10 @@
+V8: stock photo fallback
+Copy .env.example to .env and enter your existing Gemini text key and Pexels/Pixabay keys.
+ENABLE_IMAGES=1; ENABLE_GEMINI_IMAGES=0 uses Pexels first, Pixabay second.
+Set ENABLE_GEMINI_IMAGES=1 to attempt Gemini first (may incur charges).
+npm install
+python -m pip install -r server/requirements.txt
+npm run api
+In another terminal: npm run dev
+Check /api/health for configured providers. Test /api/image with a short English prompt.
+Stock photos are retrieved, not AI generated. Review relevance and provider licensing before distributing lessons. One photo per scene; diagrams remain fallback.
